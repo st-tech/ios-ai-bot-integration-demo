@@ -60,3 +60,10 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# Node / npm (BotClient web bridge build — see README for setup)
+/Bot Demo/Frameworks/BotClient/Sources/BotClient/Resources/source/node_modules/
+/Bot Demo/Frameworks/BotClient/Sources/BotClient/Resources/BotClientWebResources/bundle.js
+
+# macOS
+.DS_Store

@@ -1,0 +1,21 @@
+{
+  "name": "source",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild BotClientClient.ts --bundle --platform=browser --target=safari18 --format=iife --external:node:fs --external:node:path --loader:.md=text --outfile=../BotClientWebResources/bundle.js",
+    "watch": "esbuild BotClientClient.ts --bundle --platform=browser --target=safari18 --format=iife --external:node:fs --external:node:path --loader:.md=text --outfile=../BotClientWebResources/bundle.js --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.104.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0",
+    "typescript": "^6.0.3"
+  }
+}

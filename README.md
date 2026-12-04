@@ -26,6 +26,9 @@ Set your key in `Bot Demo/Bot Demo/FakeApp/Bot/BotConfig.swift` (`BotConfig.apiK
 ### 3. Open and run the app
 Open `Bot Demo/Bot Demo.xcodeproj` in Xcode and run the "Bot Demo" scheme.
 
+## License
+[MIT](LICENSE)
+
 ---
 
 ## 日本語
@@ -56,3 +59,6 @@ npm run build
 
 #### 3. アプリを開いて実行する
 Xcodeで`Bot Demo/Bot Demo.xcodeproj`を開き、「Bot Demo」スキームを実行してください。
+
+### ライセンス
+[MIT](LICENSE)

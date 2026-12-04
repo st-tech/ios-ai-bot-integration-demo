@@ -45,7 +45,7 @@ struct ProfilePickerView: View {
                     .foregroundStyle(.tint)
                 VStack(alignment: .leading, spacing: 4) {
                     Text(user.name).font(.headline).foregroundStyle(.primary)
-                    Text(subtitle).font(.caption).foregroundStyle(.secondary)
+                    Text(LocalizedStringKey(subtitle)).font(.caption).foregroundStyle(.secondary)
                 }
                 Spacer()
                 Image(systemName: "chevron.right").foregroundStyle(.secondary)

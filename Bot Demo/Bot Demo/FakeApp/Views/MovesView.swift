@@ -11,7 +11,7 @@ struct MovesView: View {
                 ForEach(MoveCategory.allCases, id: \.self) { category in
                     let movesInCategory = trainingManager.moves.filter { $0.category == category }
                     if !movesInCategory.isEmpty {
-                        Section(category.rawValue) {
+                        Section(LocalizedStringKey(category.rawValue)) {
                             ForEach(movesInCategory) { move in
                                 NavigationLink(value: MovesRoute.detail(move.id)) {
                                     moveRow(move)
@@ -39,8 +39,8 @@ struct MovesView: View {
                 .foregroundStyle(.tint)
                 .frame(width: 28)
             VStack(alignment: .leading) {
-                Text(move.name)
-                Text(move.difficulty.rawValue)
+                Text(LocalizedStringKey(move.name))
+                Text(LocalizedStringKey(move.difficulty.rawValue))
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }

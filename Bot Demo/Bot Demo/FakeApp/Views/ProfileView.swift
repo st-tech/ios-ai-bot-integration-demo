@@ -11,7 +11,9 @@ struct ProfileView: View {
                 Section("Profile") {
                     LabeledContent("Name", value: user.name)
                     LabeledContent("Age", value: "\(user.age)")
-                    LabeledContent("Gender", value: user.gender)
+                    LabeledContent("Gender") {
+                        Text(LocalizedStringKey(user.gender))
+                    }
                     LabeledContent("Training since", value: user.joinDate.formatted(date: .abbreviated, time: .omitted))
                 }
             }

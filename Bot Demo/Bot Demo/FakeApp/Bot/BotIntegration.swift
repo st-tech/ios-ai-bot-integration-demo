@@ -41,7 +41,8 @@ enum BotIntegration {
                 upgradeableFeatures: subscriptionManager.upgradeableFeatures,
                 numberOfGoals: trainingManager.goals.count,
                 numberOfAchievedGoals: trainingManager.achievedGoals.count,
-                activeGoals: activeGoals
+                activeGoals: activeGoals,
+                preferredLanguage: Bundle.main.preferredLocalizations.first ?? "en"
             )
         }
     }

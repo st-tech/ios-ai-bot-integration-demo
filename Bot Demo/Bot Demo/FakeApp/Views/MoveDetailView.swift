@@ -10,15 +10,21 @@ struct MoveDetailView: View {
     var body: some View {
         List {
             Section {
-                Text(move.description)
+                Text(LocalizedStringKey(move.description))
             }
             Section("Details") {
-                LabeledContent("Category", value: move.category.rawValue)
-                LabeledContent("Difficulty", value: move.difficulty.rawValue)
+                LabeledContent("Category") {
+                    Text(LocalizedStringKey(move.category.rawValue))
+                }
+                LabeledContent("Difficulty") {
+                    Text(LocalizedStringKey(move.difficulty.rawValue))
+                }
             }
             if let stat = trainingManager.bestStat(forMoveId: move.id) {
                 Section("Best Stat") {
-                    LabeledContent("Best streak", value: "\(stat.streak) \(stat.unit)")
+                    let unitText = String(localized: String.LocalizationValue(stat.unit))
+                    let streakText: String = "\(stat.streak) \(unitText)"
+                    LabeledContent("Best streak", value: streakText)
                 }
             }
             Section {
@@ -45,6 +51,6 @@ struct MoveDetailView: View {
                 }
             }
         }
-        .navigationTitle(move.name)
+        .navigationTitle(LocalizedStringKey(move.name))
     }
 }

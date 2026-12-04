@@ -38,7 +38,8 @@ struct HomeView: View {
                         Label("Log a training session", systemImage: "plus.circle.fill")
                     }
                     if let justLoggedMove {
-                        Text("Logged a session for \(justLoggedMove.name) 🎉")
+                        let moveName = String(localized: String.LocalizationValue(justLoggedMove.name))
+                        Text("Logged a session for \(moveName) 🎉")
                             .font(.footnote)
                             .foregroundStyle(.secondary)
                     }

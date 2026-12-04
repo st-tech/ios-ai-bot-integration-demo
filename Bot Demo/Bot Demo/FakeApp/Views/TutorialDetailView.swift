@@ -6,14 +6,18 @@ struct TutorialDetailView: View {
     var body: some View {
         List {
             Section {
-                Text(tutorial.summary)
+                Text(LocalizedStringKey(tutorial.summary))
             }
             Section("Steps") {
                 ForEach(Array(tutorial.steps.enumerated()), id: \.offset) { index, step in
-                    Label("\(index + 1). \(step)", systemImage: "checkmark.circle")
+                    Label {
+                        Text("\(index + 1). ") + Text(LocalizedStringKey(step))
+                    } icon: {
+                        Image(systemName: "checkmark.circle")
+                    }
                 }
             }
         }
-        .navigationTitle(tutorial.title)
+        .navigationTitle(LocalizedStringKey(tutorial.title))
     }
 }

@@ -124,6 +124,7 @@ extension BotClientMessenger {
         let numberOfGoals: String
         let numberOfAchievedGoals: String
         let activeGoals: [BotClientMessenger.GoalContext]
+        let preferredLanguage: String
 
         init(context: BotClientMessenger.StartContext) {
             self.userName = context.userName
@@ -138,6 +139,7 @@ extension BotClientMessenger {
             self.numberOfGoals = "\(context.numberOfGoals)"
             self.numberOfAchievedGoals = "\(context.numberOfAchievedGoals)"
             self.activeGoals = context.activeGoals
+            self.preferredLanguage = context.preferredLanguage
         }
     }
 }

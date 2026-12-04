@@ -27,14 +27,14 @@ struct SetGoalView: View {
             Section("Move") {
                 Picker("Move", selection: $selectedMoveId) {
                     ForEach(trainingManager.moves) { move in
-                        Text(move.name).tag(move.id)
+                        Text(LocalizedStringKey(move.name)).tag(move.id)
                     }
                 }
             }
             Section("Goal") {
                 Picker("Goal", selection: $goalKind) {
                     ForEach(goalKinds, id: \.self) { kind in
-                        Text(kind).tag(kind)
+                        Text(LocalizedStringKey(kind)).tag(kind)
                     }
                 }
                 Stepper("Target: \(targetValue)", value: $targetValue, in: 1...50)

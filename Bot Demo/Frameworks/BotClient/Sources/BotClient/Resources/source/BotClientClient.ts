@@ -23,6 +23,7 @@ interface BotContext {
   numberOfGoals: string;
   numberOfAchievedGoals: string;
   activeGoals: ActiveGoal[];
+  preferredLanguage: string;
 }
 
 const BASE_SYSTEM_PROMPT = basePrompt;
@@ -47,6 +48,7 @@ Gender: ${context.userGender}
 Training since: ${context.appStartDate}
 Total sessions: ${context.numberOfSessions}
 Last session: ${context.lastSessionDate}
+Preferred language: ${context.preferredLanguage}
 
 ## Features Accessible on Current Plan
 ${accessibleList}

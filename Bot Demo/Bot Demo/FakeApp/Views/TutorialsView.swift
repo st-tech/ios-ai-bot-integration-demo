@@ -19,9 +19,9 @@ struct TutorialsView: View {
                 } label: {
                     HStack {
                         VStack(alignment: .leading, spacing: 4) {
-                            Text(tutorial.title)
+                            Text(LocalizedStringKey(tutorial.title))
                                 .foregroundStyle(.primary)
-                            Text(tutorial.summary)
+                            Text(LocalizedStringKey(tutorial.summary))
                                 .font(.caption)
                                 .foregroundStyle(.secondary)
                         }

@@ -6,6 +6,7 @@ import PackageDescription
 let package = Package(
     name: "BotClient",
     defaultLocalization: "en",
+    // Supported localizations: en, ja — see Sources/BotClient/Resources/Localizable.xcstrings
     platforms: [
         .iOS(.v18)
     ],
@@ -23,6 +24,7 @@ let package = Package(
             name: "BotClient",
             resources: [
                 .copy("Resources/BotClientWebResources"),
+                .process("Resources/Localizable.xcstrings"),
             ]
         ),
     ],

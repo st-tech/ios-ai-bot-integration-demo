@@ -16,7 +16,7 @@ struct PaywallView: View {
                             .foregroundStyle(.yellow)
                         Text("Go Premium")
                             .font(.title.bold())
-                        Text(reason.message)
+                        Text(LocalizedStringKey(reason.message))
                             .font(.subheadline)
                             .foregroundStyle(.secondary)
                             .multilineTextAlignment(.center)
@@ -47,7 +47,7 @@ struct PaywallView: View {
                 Text(plan.displayName)
                     .font(.headline)
                 Spacer()
-                Text(plan.priceString)
+                Text(LocalizedStringKey(plan.priceString))
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
             }
@@ -57,7 +57,7 @@ struct PaywallView: View {
                     .foregroundStyle(.secondary)
             } else {
                 ForEach(Array(plan.unlockedFeatures).sorted(by: { $0.rawValue < $1.rawValue }), id: \.self) { feature in
-                    Label(feature.rawValue, systemImage: "checkmark")
+                    Label(LocalizedStringKey(feature.rawValue), systemImage: "checkmark")
                         .font(.caption)
                 }
             }

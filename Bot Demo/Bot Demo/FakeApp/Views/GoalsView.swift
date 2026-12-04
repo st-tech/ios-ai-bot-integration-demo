@@ -51,9 +51,9 @@ struct GoalsView: View {
     private func goalRow(_ goal: MoveGoal) -> some View {
         let move = trainingManager.move(id: goal.moveId)
         return VStack(alignment: .leading, spacing: 6) {
-            Text(move?.name ?? goal.moveId)
+            Text(LocalizedStringKey(move?.name ?? goal.moveId))
                 .font(.headline)
-            Text(goal.goalKind)
+            Text(LocalizedStringKey(goal.goalKind))
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
             if goal.isAchieved {

@@ -57,6 +57,9 @@ public class BotClientMessenger {
         public let numberOfGoals: Int
         public let numberOfAchievedGoals: Int
         public let activeGoals: [GoalContext]
+        /// BCP-47 language code (e.g. "en", "ja") the bot should reply in by default,
+        /// unless the user writes in a different language.
+        public let preferredLanguage: String
 
         public init(
             userName: String,
@@ -70,7 +73,8 @@ public class BotClientMessenger {
             upgradeableFeatures: [String],
             numberOfGoals: Int,
             numberOfAchievedGoals: Int,
-            activeGoals: [GoalContext]
+            activeGoals: [GoalContext],
+            preferredLanguage: String = "en"
         ) {
             self.userName = userName
             self.planType = planType
@@ -84,6 +88,7 @@ public class BotClientMessenger {
             self.numberOfGoals = numberOfGoals
             self.numberOfAchievedGoals = numberOfAchievedGoals
             self.activeGoals = activeGoals
+            self.preferredLanguage = preferredLanguage
         }
     }
 
